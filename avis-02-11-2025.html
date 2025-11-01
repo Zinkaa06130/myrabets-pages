@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MyraBets – Avis du jour ⚽ 02/11</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  /* Reset & Global */
+  * { margin:0; padding:0; box-sizing:border-box; font-family:'Poppins', sans-serif; }
+  body { background: linear-gradient(180deg,#0e0e0e,#1a1a1a); color:#f1f1f1; line-height:1.5; overflow-x:hidden; }
+  a { text-decoration:none; }
+
+  /* Watermark background */
+  body::before {
+    content:"@MyraBets ⚡ @MyraBets ⚡ @MyraBets ⚡";
+    position:fixed; top:0; left:0; width:100%; height:100%; font-size:5rem;
+    color:#f1f1f1; opacity:0.05; z-index:-1; pointer-events:none;
+    display:flex; align-items:center; justify-content:center; flex-wrap:wrap; transform:rotate(-25deg);
+  }
+
+  /* Header */
+  header { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; padding:2rem; background:transparent; }
+  header h1 { color:#f9d423; font-weight:700; font-size:2rem; text-shadow:0 0 8px rgba(249,212,35,0.6); }
+  header .discord-btn { background:#4ac1ff; color:#000; font-weight:700; padding:0.7rem 1.2rem; border-radius:25px; transition:all 0.3s; }
+  header .discord-btn:hover { box-shadow:0 0 15px #4ac1ff; }
+  header .twitter-mention { color:#4ac1ff; font-weight:600; margin-left:1rem; }
+
+  /* Competitions */
+  section { padding:2rem; }
+  section h2 { color:#f9d423; font-weight:700; font-size:1.8rem; text-shadow:0 0 8px rgba(249,212,35,0.6); margin-bottom:1rem; }
+
+  /* Grid */
+  .matches { display:grid; gap:2rem; grid-template-columns:1fr; }
+  @media(min-width:768px) { .matches { grid-template-columns:1fr 1fr; } }
+  @media(min-width:1024px) { .matches { grid-template-columns:1fr 1fr 1fr; } }
+
+  /* Card */
+  .match-card {
+    background: rgba(30,30,30,0.85); border-radius:25px; padding:1.5rem; position:relative;
+    box-shadow: inset 0 0 10px rgba(0,0,0,0.3), 0 10px 20px rgba(0,0,0,0.5); transition:all 0.3s;
+  }
+  .match-card:hover { transform:translateY(-5px); box-shadow: inset 0 0 15px rgba(0,0,0,0.3), 0 15px 30px rgba(0,0,0,0.6); }
+
+  /* Card watermark */
+  .match-card::before {
+    content:"@MyraBets ⚡"; position:absolute; top:20px; right:20px; font-size:3rem;
+    color:#f1f1f1; opacity:0.15; transform:rotate(-25deg); pointer-events:none;
+  }
+
+  /* Match info */
+  .teams { font-weight:700; font-size:1.2rem; color:#f9d423; margin-bottom:0.5rem; }
+  .teams::after { content:" ⚽"; }
+  .avis { margin:0.5rem 0; }
+  .total-goals, .buteurs, .score, .stat { margin:0.3rem 0; }
+  .highlight { color:#4ac1ff; font-weight:600; }
+
+  /* Buttons */
+  .buttons { margin-top:1rem; display:flex; flex-wrap:wrap; gap:0.5rem; }
+  .btn { border:none; border-radius:25px; padding:0.7rem 1.2rem; font-weight:700; cursor:pointer; transition:all 0.3s; }
+  .tweet-btn { background:#4ac1ff; color:#000; }
+  .tweet-btn:hover { box-shadow:0 0 15px #4ac1ff; }
+  .share-btn { background:#f9d423; color:#000; }
+  .share-btn:hover { box-shadow:0 0 15px #f9d423; }
+  .aff-btn { background:#f9d423; color:#000; }
+  .aff-btn:hover { box-shadow:0 0 15px #f9d423; }
+
+  /* Footer */
+  footer { text-align:center; padding:2rem; font-size:0.9rem; color:#f1f1f1; }
+  footer a { color:#4ac1ff; font-weight:600; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>MyraBets – Avis du jour ⚽</h1>
+  <div>
+    <a href="#" class="discord-btn">🔗 Rejoindre le Discord</a>
+    <span class="twitter-mention">@MyraBets</span>
+  </div>
+</header>
+
+<section>
+  <h2>Ligue 1 – 02/11</h2>
+  <div class="matches">
+    <!-- Match 1 -->
+    <div class="match-card">
+      <div class="teams">Rennes – Strasbourg</div>
+      <div class="avis">🔥 Léger avantage Strasbourg, équipe plus régulière et confiante</div>
+      <div class="total-goals">⚽ Total de buts : <span class="highlight">+2,5</span></div>
+      <div class="buteurs">🎯 Buteur(s) à tenter : Lepaul / Panichelli</div>
+      <div class="score">🎯 Score exact à tenter : 1–2 ou 2–2</div>
+      <div class="stat">📊 Rennes n’a gagné aucun de ses 6 derniers matchs, tandis que Strasbourg affiche 50% de victoires sur la période</div>
+      <div class="buttons">
+        <button class="btn tweet-btn" onclick="tweetMatch('Léger avantage Strasbourg, équipe plus régulière et confiante')">Tweet l'avis</button>
+        <button class="btn share-btn" onclick="shareImage(this)">Partager l'image</button>
+        <a href="https://bit.ly/mystakebonusFS" target="_blank" class="btn aff-btn">Jouer sur MyStake</a>
+        <a href="https://stake.bet/?c=jcqesulk" target="_blank" class="btn aff-btn">Jouer sur Stake</a>
+      </div>
+    </div>
+
+    <!-- Match 2 -->
+    <div class="match-card">
+      <div class="teams">Brest – Lyon</div>
+      <div class="avis">🔥 Avantage Lyon, plus constant et efficace malgré quelques récents accrochages défensifs. Brest peine à marquer et reste fragile offensivement.</div>
+      <div class="total-goals">⚽ Total de buts : <span class="highlight">+2,5</span></div>
+      <div class="buteurs">🎯 Buteur(s) à tenter : Romain Del Castillo / Corentin Tolisso / Afonso Moreira</div>
+      <div class="score">🎯 Score exact à tenter : 1–2 ou 0–2</div>
+      <div class="stat">📊 Brest reste sur 4 matchs sans victoire, tandis que Lyon a remporté 3 de ses 4 derniers matchs toutes compétitions confondues</div>
+      <div class="buttons">
+        <button class="btn tweet-btn" onclick="tweetMatch('Avantage Lyon, plus constant et efficace malgré quelques récents accrochages défensifs.')">Tweet l'avis</button>
+        <button class="btn share-btn" onclick="shareImage(this)">Partager l'image</button>
+        <a href="https://bit.ly/mystakebonusFS" target="_blank" class="btn aff-btn">Jouer sur MyStake</a>
+        <a href="https://stake.bet/?c=jcqesulk" target="_blank" class="btn aff-btn">Jouer sur Stake</a>
+      </div>
+    </div>
+
+    <!-- Match 3 -->
+    <div class="match-card">
+      <div class="teams">Lille – Angers</div>
+      <div class="avis">🔥 Net avantage Lille, supérieur collectivement et offensivement face à un Angers limité mais en léger regain de forme.</div>
+      <div class="total-goals">⚽ Total de buts : <span class="highlight">+2,5</span></div>
+      <div class="buteurs">🎯 Buteur(s) à tenter : Hamza Igamane / Sidiki Chérif / Olivier Giroud (si titulaire)</div>
+      <div class="score">🎯 Score exact à tenter : 3–1 ou 2–0</div>
+      <div class="stat">📊 Lille a inscrit 2,2 buts par match en moyenne, tandis qu’Angers n’a gagné qu’un seul de ses 6 derniers matchs de Ligue 1</div>
+      <div class="buttons">
+        <button class="btn tweet-btn" onclick="tweetMatch('Net avantage Lille, supérieur collectivement et offensivement face à un Angers limité')">Tweet l'avis</button>
+        <button class="btn share-btn" onclick="shareImage(this)">Partager l'image</button>
+        <a href="https://bit.ly/mystakebonusFS" target="_blank" class="btn aff-btn">Jouer sur MyStake</a>
+        <a href="https://stake.bet/?c=jcqesulk" target="_blank" class="btn aff-btn">Jouer sur Stake</a>
+      </div>
+    </div>
+
+    <!-- Match 4 -->
+    <div class="match-card">
+      <div class="teams">Toulouse – Le Havre</div>
+      <div class="avis">🔥 Match équilibré, Toulouse solide à domicile mais Le Havre en forme et difficile à battre.</div>
+      <div class="total-goals">⚽ Total de buts : <span class="highlight">+2,5</span></div>
+      <div class="buteurs">🎯 Buteur(s) à tenter : Magri / Gboho / Soumaré</div>
+      <div class="score">🎯 Score exact à tenter : 2–1 ou 1–1</div>
+      <div class="stat">📊 Le Havre reste sur 2 victoires sans encaisser de but, tandis que Toulouse marque 1,7 but par match en moyenne cette saison</div>
+      <div class="buttons">
+        <button class="btn tweet-btn" onclick="tweetMatch('Match équilibré, Toulouse solide à domicile mais Le Havre en forme et difficile à battre')">Tweet l'avis</button>
+        <button class="btn share-btn" onclick="shareImage(this)">Partager l'image</button>
+        <a href="https://bit.ly/mystakebonusFS" target="_blank" class="btn aff-btn">Jouer sur MyStake</a>
+        <a href="https://stake.bet/?c=jcqesulk" target="_blank" class="btn aff-btn">Jouer sur Stake</a>
+      </div>
+    </div>
+
+    <!-- Match 5 -->
+    <div class="match-card">
+      <div class="teams">Lens – Lorient</div>
+      <div class="avis">🔥 Net avantage Lens, plus solide et performant à domicile face à un Lorient en difficulté à l’extérieur.</div>
+      <div class="total-goals">⚽ Total de buts : <span class="highlight">+2,5</span></div>
+      <div class="buteurs">🎯 Buteur(s) à tenter : Florian Thauvin / Odsonne Edouard / Pablo Pagis</div>
+      <div class="score">🎯 Score exact à tenter : 2–0 ou 3–1</div>
+      <div class="stat">📊 Lorient n’a pris qu’1 point sur ses 5 déplacements, tandis que Lens a remporté 4 de ses 6 derniers matchs</div>
+      <div class="buttons">
+        <button class="btn tweet-btn" onclick="tweetMatch('Net avantage Lens, plus solide et performant à domicile face à un Lorient en difficulté')">Tweet l'avis</button>
+        <button class="btn share-btn" onclick="shareImage(this)">Partager l'image</button>
+        <a href="https://bit.ly/mystakebonusFS" target="_blank" class="btn aff-btn">Jouer sur MyStake</a>
+        <a href="https://stake.bet/?c=jcqesulk" target="_blank" class="btn aff-btn">Jouer sur Stake</a>
+      </div>
+    </div>
+
+    <!-- Match 6 -->
+    <div class="match-card">
+      <div class="teams">Nantes – Metz</div>
+      <div class="avis">🔥 Match ouvert entre deux équipes en difficulté, Nantes légèrement favori à domicile mais vulnérable défensivement, Metz fragile mais peut surprendre.</div>
+      <div class="total-goals">⚽ Total de buts : <span class="highlight">+2,5</span></div>
+      <div class="buteurs">🎯 Buteur(s) à tenter : B. Guirassy / Y. El Arabi / H. Diallo</div>
+      <div class="score">🎯 Score exact à tenter : 2–2 ou 3–1</div>
+      <div class="stat">📊 Nantes a encaissé 5 buts lors de ses 2 derniers matchs, tandis que Metz a marqué seulement 1 but sur ses 6 dernières rencontres, mais vient de s’imposer 2–0 contre Lens</div>
+      <div class="buttons">
+        <button class="btn tweet-btn" onclick="tweetMatch('Match ouvert entre deux équipes en difficulté, Nantes légèrement favori à domicile mais vulnérable')">Tweet l'avis</button>
+        <button class="btn share-btn" onclick="shareImage(this)">Partager l'image</button>
+        <a href="https://bit.ly/mystakebonusFS" target="_blank" class="btn aff-btn">Jouer sur MyStake</a>
+        <a href="https://stake.bet/?c=jcqesulk" target="_blank" class="btn aff-btn">Jouer sur Stake</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <div>Twitter : <a href="https://x.com/MyraBets" target="_blank">@MyraBets</a></div>
+  <div>Site : <a href="https://myraclub.netlify.app" target="_blank">myraclub.netlify.app</a></div>
+</footer>
+
+<script>
+  function tweetMatch(avisDebut) {
+    let text = avisDebut;
+    if(text.length > 80) { text = text.substring(0,77)+'…'; }
+    let url = 'https://x.com/MyraBets';
+    let tweetUrl = `https://twitter.com/intent/tweet?text=${encodeURIComponent(text)}&via=MyraBets&url=${encodeURIComponent(url)}`;
+    window.open(tweetUrl,'_blank');
+  }
+
+  function shareImage(button){
+    alert('Placeholder : génération d\'image côté client avec watermark et logo.');
+  }
+</script>
+
+</body>
+</html>
+
+
+
+
+
+
+
